@@ -1,73 +1,69 @@
-<h1 align="center">Hi there, I'm Vishva Patel! <img src="https://media.giphy.com/media/hvRJCLFzcasr14yMyz/giphy.gif" width="35"></h1>
+<h1 align="center">Hi there, I'm Vishva Patel 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0077B5&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Sophomore+%40+GSFC+University;Exploring+AI,+ML+%26+Data+Science;Building+solid+foundations+in+Java+%26+C%2B%2B" alt="Typing Effect" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=B.Tech+CSE+Sophomore+%40+GSFC+University;Exploring+GenAI,+ML+%26+Data+Science;Building+Core+Foundations+in+Java+%26+C%2B%2B" alt="Typing Effect" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🎓_B.Tech_CSE-GSFC_University-2ea44f?style=for-the-badge" alt="University" />
-  <img src="https://img.shields.io/badge/🤖_Focus-AI_%26_Machine_Learning-0366d6?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/💻_Code-Java_%7C_C%2B%2B_%7C_Python-d73a49?style=for-the-badge" alt="Skills" />
+  <a href="https://www.linkedin.com/in/vishvapatel-cse/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vishvampatel2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/vishvampatel2006-creator">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="120" alt="Coding Animation" />
-</div>
-
----
+<br>
 
 ### 🚀 About Me
-> *Crafting logical solutions and exploring the future of AI. 🌌*
+> *"Crafting logical solutions and exploring the future of AI."*
 
-- 💻 **Current Grind:** Working through *Learn 100 Days of Core of CSE Basics Fundamentals and Logics* — covering DSA, Web Tech, C/C++, Java OOP, Python, and core systems fundamentals.
-- 🧠 **Tech Focus:** Deep diving into GenAI, Machine Learning, and Data Science (Upskilled via IBM & Tata Forage).
-- 🏗️ **Building:** From core systems like my *Courier Delivery Tracker* to PropTech projects like *Societa*.
-- ⚡ **Outside the IDE:** When I'm not pushing code from my ASUS TUF, you'll find me hitting the gym or experimenting with portrait photography! 📸💪
+- 🎓 **Education:** B.Tech in Computer Science & Engineering (Sophomore) @ **GSFC University**
+- 💻 **Currently Grinding:** *Learn 100 Days of Core of CSE Basics Fundamentals and Logics* — DSA, Web Tech, C/C++, Java OOP, Python & Core Systems
+- 🤖 **Tech Focus:** GenAI, Machine Learning & Data Science (Upskilled via **IBM** & **Tata Forage**)
+- 🏗️ **Projects & Builds:** From core systems like **Courier Management System** to PropTech ideas like **Societa**
+- ⚡ **Beyond Code:** Gym sessions, portrait photography, and pushing code from my **ASUS TUF**
 
 ---
 
 ### 🛠️ Tech Stack & Tools
-- **Languages:** Java, C++, C, Python, HTML, CSS, JavaScript, PHP
-- **Data Science & ML:** NumPy, Pandas, Matplotlib, Google Colab, Kaggle
-- **Tools & Platforms:** Git, GitHub, VS Code
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,html,css,php,git,github,vscode" height="60" alt="Tech Stack Icons" />
-</div>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Java, C++, C, Python, JavaScript, HTML5, CSS3, PHP |
+| **AI, ML & Data** | NumPy, Pandas, Matplotlib, Google Colab, Kaggle |
+| **Tools & Platforms** | Git, GitHub, VS Code |
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/vishvapatel-cse/">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
-  <a href="mailto:vishvampatel2006@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="email logo" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,html,css,php,git,github,vscode&perline=6" alt="Tech Stack Icons" />
+</p>
 
 ---
 
 ### 📌 Featured Repositories
-- 📦 **[Courier Management System](https://github.com/vishvampatel2006-creator/Courier-Management-System):** Interactive console-based Java application using OOPs, Collections, and File I/O.
-- 🐍 **[Python Coursework](https://github.com/vishvampatel2006-creator/Python-Coursework):** Python programs and Google Colab notebooks exploring data analysis and core scripting.
-- ☕ **[Java Coursework](https://github.com/vishvampatel2006-creator/JAVA-Course-work):** Core Object-Oriented Programming implementations and university lab assignments.
+
+| Project / Repo | Description | Highlights |
+| :--- | :--- | :--- |
+| 📦 **[Courier Management System](https://github.com/vishvampatel2006-creator/Courier-Management-System)** | Interactive console-based application for managing deliveries & tracking. | Java, OOP, Collections, File I/O |
+| 🐍 **[Python Coursework](https://github.com/vishvampatel2006-creator/Python-Coursework)** | Scripts and Colab notebooks covering core Python & data analysis. | Python, Colab, Data Analysis |
+| ☕ **[Java Coursework](https://github.com/vishvampatel2006-creator/JAVA-Course-work)** | Object-oriented implementations and university lab exercises. | Java OOP, Core Lab Work |
 
 ---
 
-### 👾 Contribution Graph
-<div align="center">
+### 📈 GitHub Activity & Stats
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph.svg">
     <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph-dark.svg">
   </picture>
-</div>
+</p>
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishvampatel2006-creator&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishvampatel2006-creator&theme=radical" alt="GitHub Streak" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vishvampatel2006-creator&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishvampatel2006-creator&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
