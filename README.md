@@ -1,18 +1,18 @@
 <h1 align="center">Hi there, I'm Vishva Patel 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=B.Tech+CSE+Sophomore+%40+GSFC+University;Exploring+GenAI,+ML+%26+Data+Science;Building+Core+Foundations+in+Java+%26+C%2B%2B" alt="Typing Effect" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=620&lines=B.Tech+CSE+Sophomore+%40+GSFC+University;Exploring+GenAI,+ML+%26+Data+Science;Building+Core+Foundations+in+Java+%26+C%2B%2B" alt="Typing Effect" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vishvapatel-cse/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-16A34A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vishvampatel2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/vishvampatel2006-creator">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-EAB308?style=for-the-badge&logo=github&logoColor=111827" alt="GitHub" />
   </a>
 </p>
 
@@ -55,6 +55,12 @@
 
 ### 📈 GitHub Activity & Stats
 
+| Metric | Value | Timeline |
+| :--- | :--- | :--- |
+| 🟢 **Total Contributions** | **84** | May 20 – Present |
+| 🟡 **Current Streak** | **25 Days** | Nov 14 – Dec 8, 2026 |
+| 🔴 **Longest Streak** | **25 Days** | Nov 14 – Dec 8, 2026 |
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph-dark.svg">
@@ -64,6 +70,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishvampatel2006-creator&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishvampatel2006-creator&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vishvampatel2006-creator&show_icons=true&title_color=22C55E&icon_color=EAB308&text_color=F8FAFC&ring_color=EF4444&bg_color=0F172A&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishvampatel2006-creator&ring=EF4444&fire=EAB308&currStreakLabel=22C55E&sideNums=F8FAFC&sideLabels=F8FAFC&dates=CBD5E1&background=0F172A&hide_border=true" alt="GitHub Streak" />
 </p>
