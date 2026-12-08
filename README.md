@@ -55,12 +55,6 @@
 
 ### 📈 GitHub Activity & Stats
 
-| Metric | Value | Timeline |
-| :--- | :--- | :--- |
-| 🟢 **Total Contributions** | **84** | May 20 – Present |
-| 🟡 **Current Streak** | **25 Days** | Nov 14 – Dec 8, 2026 |
-| 🔴 **Longest Streak** | **25 Days** | Nov 14 – Dec 8, 2026 |
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph-dark.svg">
@@ -70,6 +64,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishvampatel2006-creator&show_icons=true&title_color=22C55E&icon_color=EAB308&text_color=F8FAFC&ring_color=EF4444&bg_color=0F172A&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishvampatel2006-creator&ring=EF4444&fire=EAB308&currStreakLabel=22C55E&sideNums=F8FAFC&sideLabels=F8FAFC&dates=CBD5E1&background=0F172A&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vishvampatel2006-creator&show_icons=true&title_color=22C55E&icon_color=EAB308&text_color=FFFFFF&ring_color=EF4444&bg_color=0F172A&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishvampatel2006-creator&ring=EF4444&fire=EAB308&currStreakNum=FFFFFF&currStreakLabel=22C55E&sideNums=FFFFFF&sideLabels=FFFFFF&dates=E2E8F0&background=0F172A&hide_border=true" alt="GitHub Streak" />
 </p>
