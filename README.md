@@ -1,69 +1,115 @@
-<h1 align="center">Hi there, I'm Vishva Patel 👋</h1>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · vishvampatel2006-creator</sub></p>
+<h1>Vishva Patel</h1>
+<h2>AI/ML &amp; Full-Stack Software Engineer</h2>
+<p>Building strong core computer science fundamentals and shipping practical software in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Vadodara, India · B.Tech CSE (AI, ML &amp; Data Science) @ GSFC University</sub></p>
+<p><a href="https://github.com/vishvampatel2006-creator">GitHub</a> &nbsp;·&nbsp; <a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/">Website</a> &nbsp;·&nbsp; <a href="https://leetcode.com/u/Vishva0512/">LeetCode</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/vishvampatel2006-creator" width="180" alt="Vishva Patel GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer · AI/ML &amp; Full-Stack · Python · Java · C++ · Web</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>Active repositories · Core CSE, DSA, OOP &amp; PropTech builds</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>100 Days of Core CSE · Winter Intern @ GUIITAR Council</p></td>
+</tr>
+</table>
+
+<p><sub>Building strong core computer science fundamentals and shipping practical software in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>10+</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>100</strong><br /><sub>Day Code Challenge</sub></td>
+<td width="25%" align="center"><strong>4+</strong><br /><sub>Core Projects</sub></td>
+<td width="25%" align="center"><strong>AI / ML</strong><br /><sub>Specialized Track</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=620&lines=B.Tech+CSE+Sophomore+%40+GSFC+University;Exploring+GenAI,+ML+%26+Data+Science;Building+Core+Foundations+in+Java+%26+C%2B%2B" alt="Typing Effect" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&v=recruiter-stats-1&mode=dark" width="100%" alt="Vishva Patel GitHub proof metrics" />
+</picture>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&repos=vishvampatel2006-creator%2F100-Days-Of-Code%2Cvishvampatel2006-creator%2FCourier-Management-System%2Cvishvampatel2006-creator%2Fportfolio-prototype&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&repos=vishvampatel2006-creator%2F100-Days-Of-Code%2Cvishvampatel2006-creator%2FCourier-Management-System%2Cvishvampatel2006-creator%2Fportfolio-prototype&v=recruiter-projects-1&mode=dark" width="100%" alt="Vishva Patel selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/vishvampatel2006-creator/100-Days-Of-Code">100-Days-Of-Code</a></h3>
+<p>Learn 100 Days of Core of CSE Basics Fundamentals and Logics — daily implementations across C, C++, Java, Python, DSA, OS, CO &amp; Web Technologies.</p>
+<p><sub>C++ · Java · Python · DSA · Core CSE</sub></p>
+<p><a href="https://github.com/vishvampatel2006-creator/100-Days-Of-Code">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/vishvampatel2006-creator/Courier-Management-System">Courier-Management-System</a></h3><p>Console-based parcel delivery tracker built with OOP encapsulation, collections &amp; CSV persistence.</p><p><sub>Java · File I/O · OOP</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vishvampatel2006-creator/portfolio-prototype">portfolio-prototype</a></h3><p>Responsive personal developer portfolio showcasing projects, certifications &amp; roadmap.</p><p><sub>HTML · Tailwind CSS · JavaScript</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vishvampatel2006-creator">Societa (PropTech MVP)</a></h3><p>Housing society maintenance &amp; common expense ledger web and Android application.</p><p><sub>Full-Stack · Web &amp; Android</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vishvapatel-cse/">
-    <img src="https://img.shields.io/badge/LinkedIn-16A34A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:vishvampatel2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/vishvampatel2006-creator">
-    <img src="https://img.shields.io/badge/GitHub-EAB308?style=for-the-badge&logo=github&logoColor=111827" alt="GitHub" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&v=recruiter-stack-1&mode=dark" width="100%" alt="Vishva Patel technology stack" />
+</picture>
 </p>
 
-<br>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>AI/ML &amp; Data Science</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>OOP &amp; Systems</sub></td>
+<td width="20%" align="center"><strong>C / C++</strong><br /><sub>DSA &amp; Core CSE</sub></td>
+<td width="20%" align="center"><strong>JavaScript / PHP</strong><br /><sub>Full-Stack Web</sub></td>
+<td width="20%" align="center"><strong>HTML / CSS</strong><br /><sub>Frontend &amp; UI</sub></td>
+</tr>
+</table>
 
-### 🚀 About Me
-> *"Crafting logical solutions and exploring the future of AI."*
-
-- 🎓 **Education:** B.Tech in Computer Science & Engineering (Sophomore) @ **GSFC University**
-- 💻 **Currently Grinding:** *Learn 100 Days of Core of CSE Basics Fundamentals and Logics* — DSA, Web Tech, C/C++, Java OOP, Python & Core Systems
-- 🤖 **Tech Focus:** GenAI, Machine Learning & Data Science (Upskilled via **IBM** & **Tata Forage**)
-- 🏗️ **Projects & Builds:** From core systems like **Courier Management System** to PropTech ideas like **Societa**
-- ⚡ **Beyond Code:** Gym sessions, portrait photography, and pushing code from my **ASUS TUF**
-
----
-
-### 🛠️ Tech Stack & Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Java, C++, C, Python, JavaScript, HTML5, CSS3, PHP |
-| **AI, ML & Data** | NumPy, Pandas, Matplotlib, Google Colab, Kaggle |
-| **Tools & Platforms** | Git, GitHub, VS Code |
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,html,css,php,git,github,vscode&perline=6" alt="Tech Stack Icons" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fvishvampatel2006-creator&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Vishva Patel contribution activity" />
+</picture>
 </p>
 
----
+<hr />
 
-### 📌 Featured Repositories
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to software engineering internships, AI/ML collaborations, and practical product builds.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/vishvampatel2006-creator">GitHub</a><br /><a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/">Website</a><br /><a href="https://leetcode.com/u/Vishva0512/">LeetCode</a></td>
+</tr>
+</table>
 
-| Project / Repo | Description | Highlights |
-| :--- | :--- | :--- |
-| 📦 **[Courier Management System](https://github.com/vishvampatel2006-creator/Courier-Management-System)** | Interactive console-based application for managing deliveries & tracking. | Java, OOP, Collections, File I/O |
-| 🐍 **[Python Coursework](https://github.com/vishvampatel2006-creator/Python-Coursework)** | Scripts and Colab notebooks covering core Python & data analysis. | Python, Colab, Data Analysis |
-| ☕ **[Java Coursework](https://github.com/vishvampatel2006-creator/JAVA-Course-work)** | Object-oriented implementations and university lab exercises. | Java OOP, Core Lab Work |
-
----
-
-### 📈 GitHub Activity & Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph.svg">
-    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/vishvampatel2006-creator/vishvampatel2006-creator/output/pacman-contribution-graph-dark.svg">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishvampatel2006-creator&show_icons=true&title_color=22C55E&icon_color=EAB308&text_color=FFFFFF&ring_color=EF4444&bg_color=0F172A&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishvampatel2006-creator&ring=EF4444&fire=EAB308&currStreakNum=FFFFFF&currStreakLabel=22C55E&sideNums=FFFFFF&sideLabels=FFFFFF&dates=E2E8F0&background=0F172A&hide_border=true" alt="GitHub Streak" />
-</p>
+<p align="center"><sub>Vishva Patel · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
