@@ -1,33 +1,29 @@
 <div align="center">
 
-<!-- GTA VI / Neon Sunset Banner (Add your custom banner at ./assets/gta-banner.png or .gif) -->
-<img src="./assets/gta-banner.png" width="100%" alt="Vishva Patel GTA Style Banner" />
+<!-- Modern Minimal Tech Banner -->
+<img src="./assets/tech-banner.png" width="100%" alt="Vishva Patel - Developer Banner" />
 
-<h1>VISHVA PATEL // VICE BUILD</h1>
+<h1>VISHVA PATEL</h1>
 <p><b>AI, ML &amp; Data Science Track · Full-Stack &amp; Core CSE</b></p>
 <p>Vadodara, Gujarat · B.Tech CSE @ GSFC University</p>
 
 <p>
-  <img src="https://img.shields.io/badge/MODE-BUILDING%20IN%20PUBLIC-FF2A85?style=for-the-badge" alt="Building in public" />
-  <img src="https://img.shields.io/badge/CHALLENGE-100%20DAYS%20CORE%20CSE-00F5D4?style=for-the-badge" alt="100 Days Core CSE" />
-  <img src="https://img.shields.io/badge/INTERNSHIP-GUIITAR%20COUNCIL-9B5DE5?style=for-the-badge" alt="GUIITAR Council Internship" />
+  <img src="https://img.shields.io/badge/MODE-BUILDING%20IN%20PUBLIC-00B4D8?style=for-the-badge" alt="Building in public" />
+  <img src="https://img.shields.io/badge/CHALLENGE-100%20DAYS%20CORE%20CSE-06D6A0?style=for-the-badge" alt="100 Days Core CSE" />
+  <img src="https://img.shields.io/badge/INTERNSHIP-GUIITAR%20COUNCIL-7209B7?style=for-the-badge" alt="GUIITAR Council Internship" />
 </p>
 
 <p>
-  <a href="https://github.com/vishvampatel2006-creator"><img src="https://img.shields.io/badge/GITHUB-11111B?style=for-the-badge&logo=github&logoColor=FF2A85" alt="GitHub" /></a>
-  <a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/"><img src="https://img.shields.io/badge/PORTFOLIO-11111B?style=for-the-badge&logo=googlechrome&logoColor=00F5D4" alt="Portfolio" /></a>
-  <a href="https://leetcode.com/u/Vishva0512/"><img src="https://img.shields.io/badge/LEETCODE-11111B?style=for-the-badge&logo=leetcode&logoColor=FEE440" alt="LeetCode" /></a>
+  <a href="https://github.com/vishvampatel2006-creator"><img src="https://img.shields.io/badge/GITHUB-11111B?style=for-the-badge&logo=github&logoColor=00B4D8" alt="GitHub" /></a>
+  <a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/"><img src="https://img.shields.io/badge/PORTFOLIO-11111B?style=for-the-badge&logo=googlechrome&logoColor=06D6A0" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/u/Vishva0512/"><img src="https://img.shields.io/badge/LEETCODE-11111B?style=for-the-badge&logo=leetcode&logoColor=FFB703" alt="LeetCode" /></a>
 </p>
 
 </div>
 
 ---
 
-## BILLBOARD 01 // ABOUT & STATS
-
-<p align="center">
-  <img src="./assets/gta-stats-billboard.png" width="100%" alt="GTA Style Stats Billboard" />
-</p>
+## 🚀 ABOUT & STATS
 
 | Stat / Metric | Current Status |
 | :--- | :--- |
@@ -38,11 +34,7 @@
 
 ---
 
-## BILLBOARD 02 // FEATURED MISSIONS (PROJECTS)
-
-<p align="center">
-  <img src="./assets/gta-projects-billboard.png" width="100%" alt="GTA Style Projects Billboard" />
-</p>
+## 💻 FEATURED PROJECTS
 
 - **[100-Days-Of-Code](https://github.com/vishvampatel2006-creator/100-Days-Of-Code)** — Daily core CSE fundamentals &amp; logic across C, C++, Java, Python, DSA, OS, COA, and Web Technologies.
 - **[Courier-Management-System](https://github.com/vishvampatel2006-creator/Courier-Management-System)** — Console-based parcel delivery tracker in Java with OOP, collections, and CSV persistence.
@@ -51,11 +43,7 @@
 
 ---
 
-## BILLBOARD 03 // TECH STACK & ARSENAL
-
-<p align="center">
-  <img src="./assets/gta-stack-billboard.png" width="100%" alt="GTA Style Tech Stack Billboard" />
-</p>
+## 🛠️ TECH STACK & ARSENAL
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
