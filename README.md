@@ -32,7 +32,7 @@
 | Stat / Metric | Current Status |
 | :--- | :--- |
 | **Role &amp; Track** | B.Tech CSE · AI, ML &amp; Data Science |
-| **Active Sprint** | 100 Days of Core of CSE Basics Fundamentals and Logics |
+| **Active Sprint** | 100 Days of Core CSE Fundamentals &amp; Logic |
 | **Winter Internship** | GUIITAR Council (Dec 2026) · Societa MVP |
 | **Core Focus** | Python, Java, C++, C, Web &amp; Problem Solving |
 
@@ -44,14 +44,14 @@
   <img src="./assets/gta-projects-billboard.png" width="100%" alt="GTA Style Projects Billboard" />
 </p>
 
-* **[100-Days-Of-Code](https://github.com/vishvampatel2006-creator/100-Days-Of-Code)** — Daily core CSE fundamentals &amp; logic across C, C++, Java, Python, DSA, OS, CO, ane Web Technologies.
-* **[Courier-Management-System](https://github.com/vishvampatel2006-creator/Courier-Management-System)** — Console-based parcel delivery tracker in Java with OOP, collections, ane CSV persistence.
-* **[portfolio-prototype](https://github.com/vishvampatel2006-creator/portfolio-prototype)** — Personal developer portfolio built with HTML &amp; Tailwind CSS on GitHub Pages.
-* **Societa (PropTech MVP)** — Housing society maintenance &amp; common expense ledger web ane Android app built during winter internship.
+- **[100-Days-Of-Code](https://github.com/vishvampatel2006-creator/100-Days-Of-Code)** — Daily core CSE fundamentals &amp; logic across C, C++, Java, Python, DSA, OS, COA, and Web Technologies.
+- **[Courier-Management-System](https://github.com/vishvampatel2006-creator/Courier-Management-System)** — Console-based parcel delivery tracker in Java with OOP, collections, and CSV persistence.
+- **[portfolio-prototype](https://github.com/vishvampatel2006-creator/portfolio-prototype)** — Personal developer portfolio built with HTML &amp; Tailwind CSS on GitHub Pages.
+- **Societa (PropTech MVP)** — Housing society maintenance &amp; common expense ledger web and Android app built during winter internship.
 
 ---
 
-## BILLBOARD 03 // TECH STACK &amp; ARSENAL
+## BILLBOARD 03 // TECH STACK & ARSENAL
 
 <p align="center">
   <img src="./assets/gta-stack-billboard.png" width="100%" alt="GTA Style Tech Stack Billboard" />
