@@ -8,8 +8,13 @@
 <h2>Frontend or full-stack engineer</h2>
 <p>B.Tech CSE Undergraduate | Exploring AI, Machine Learning, &amp; Data Science | Fluent in Java, C++, and Python</p>
 <p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in VADODRA , INDIA</sub></p>
-<p><a href="https://github.com/vishvampatel2006-creator">GitHub</a></p>
+<p><sub>Based in VADODARA , INDIA</sub></p>
+<p>
+  <a href="https://github.com/vishvampatel2006-creator">GitHub</a> ·
+  <a href="https://leetcode.com/u/Vishva0512/">LeetCode</a> ·
+  <a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">LinkedIn</a>
+</p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/286295455?u=498f68a4d8f112d7d8072da6c59424c0a391c1eb&amp;v=4" width="180" alt="PATEL VISHVA MUKESKUMAR GitHub avatar" />
@@ -107,8 +112,11 @@
 <table width="100%">
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/vishvampatel2006-creator">GitHub</a></td>
+<td width="38%" valign="middle" align="right">
+  <a href="https://github.com/vishvampatel2006-creator">GitHub</a> ·
+  <a href="https://leetcode.com/u/Vishva0512/">LeetCode</a> ·
+  <a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">LinkedIn</a>
+</td>
 </tr>
 </table>
-
-<p align="center"><sub>PATEL VISHVA MUKESKUMAR · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vishvampatel2006-creator">GitSkins</a></sub></p>
