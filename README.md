@@ -1,67 +1,114 @@
 <div align="center">
 
-<!-- Modern Minimal Tech Banner -->
-<img src="./assets/tech-banner.png" width="100%" alt="Vishva Patel - Developer Banner" />
-
-<h1>VISHVA PATEL</h1>
-<p><b>AI, ML &amp; Data Science Track · Full-Stack &amp; Core CSE</b></p>
-<p>Vadodara, Gujarat · B.Tech CSE @ GSFC University</p>
-
-<p>
-  <img src="https://img.shields.io/badge/MODE-BUILDING%20IN%20PUBLIC-00B4D8?style=for-the-badge" alt="Building in public" />
-  <img src="https://img.shields.io/badge/CHALLENGE-100%20DAYS%20CORE%20CSE-06D6A0?style=for-the-badge" alt="100 Days Core CSE" />
-  <img src="https://img.shields.io/badge/INTERNSHIP-GUIITAR%20COUNCIL-7209B7?style=for-the-badge" alt="GUIITAR Council Internship" />
-</p>
-
-<p>
-  <a href="https://github.com/vishvampatel2006-creator"><img src="https://img.shields.io/badge/GITHUB-11111B?style=for-the-badge&logo=github&logoColor=00B4D8" alt="GitHub" /></a>
-  <a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/"><img src="https://img.shields.io/badge/PORTFOLIO-11111B?style=for-the-badge&logo=googlechrome&logoColor=06D6A0" alt="Portfolio" /></a>
-  <a href="https://leetcode.com/u/Vishva0512/"><img src="https://img.shields.io/badge/LEETCODE-11111B?style=for-the-badge&logo=leetcode&logoColor=FFB703" alt="LeetCode" /></a>
-</p>
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · vishvampatel2006-creator</sub></p>
+<h1>PATEL VISHVA MUKESKUMAR</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>B.Tech CSE Undergraduate | Exploring AI, Machine Learning, &amp; Data Science | Fluent in Java, C++, and Python</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in VADODRA , INDIA</sub></p>
+<p><a href="https://github.com/vishvampatel2006-creator">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/286295455?u=498f68a4d8f112d7d8072da6c59424c0a391c1eb&amp;v=4" width="180" alt="PATEL VISHVA MUKESKUMAR GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## 🚀 ABOUT & STATS
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · HTML · Java</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>9 repositories · 3 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>98 contributions · 41 active days</p></td>
+</tr>
+</table>
 
-| Stat / Metric | Current Status |
-| :--- | :--- |
-| **Role &amp; Track** | B.Tech CSE · AI, ML &amp; Data Science |
-| **Active Sprint** | 100 Days of Core CSE Fundamentals &amp; Logic |
-| **Winter Internship** | GUIITAR Council (Dec 2026) · Societa MVP |
-| **Core Focus** | Python, Java, C++, C, Web &amp; Problem Solving |
+<p><sub>B.Tech CSE Undergraduate | Exploring AI, Machine Learning, &amp; Data Science | Fluent in Java, C++, and Python</sub></p>
 
----
+<h2>Proof at a glance</h2>
 
-## 💻 FEATURED PROJECTS
-
-- **[100-Days-Of-Code](https://github.com/vishvampatel2006-creator/100-Days-Of-Code)** — Daily core CSE fundamentals &amp; logic across C, C++, Java, Python, DSA, OS, COA, and Web Technologies.
-- **[Courier-Management-System](https://github.com/vishvampatel2006-creator/Courier-Management-System)** — Console-based parcel delivery tracker in Java with OOP, collections, and CSV persistence.
-- **[portfolio-prototype](https://github.com/vishvampatel2006-creator/portfolio-prototype)** — Personal developer portfolio built with HTML &amp; Tailwind CSS on GitHub Pages.
-- **Societa (PropTech MVP)** — Housing society maintenance &amp; common expense ledger web and Android app built during winter internship.
-
----
-
-## 🛠️ TECH STACK & ARSENAL
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
----
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>98</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <sub>Built by <b>Vishva Patel</b> · <a href="https://github.com/vishvampatel2006-creator">GitHub</a> · <a href="https://vishvampatel2006-creator.github.io/portfolio-prototype/">Portfolio</a> · <a href="https://leetcode.com/u/Vishva0512/">LeetCode</a></sub>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vishvampatel2006-creator"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="PATEL VISHVA MUKESKUMAR GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&repos=vishvampatel2006-creator%2F100-Days-Of-Code%2Cvishvampatel2006-creator%2FCourier-Management-System%2Cvishvampatel2006-creator%2Fvishvampatel2006-creator&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&repos=vishvampatel2006-creator%2F100-Days-Of-Code%2Cvishvampatel2006-creator%2FCourier-Management-System%2Cvishvampatel2006-creator%2Fvishvampatel2006-creator&v=recruiter-projects-1&mode=dark" width="100%" alt="PATEL VISHVA MUKESKUMAR selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/vishvampatel2006-creator/100-Days-Of-Code">100-Days-Of-Code</a></h3>
+<p>Learn 100 Days of Core of CSE Basics Fundamentals and Logics — DSA, Web Tech, C/C++, Java OOP, Python &amp; Core Systems</p>
+<p><sub>Jupyter Notebook · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/vishvampatel2006-creator/100-Days-Of-Code">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/vishvampatel2006-creator/Courier-Management-System">Courier-Management-System</a></h3><p>An interactive console-based Java application for courier tracking and parcel management built using OOPs, Collections, and File I/O.</p><p><sub>Java · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/vishvampatel2006-creator/vishvampatel2006-creator">vishvampatel2006-creator</a></h3><p>My GitHub Profile README &amp; Tech Portfolio</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="PATEL VISHVA MUKESKUMAR technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>67% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>24% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>4% of public code</sub></td>
+<td width="20%" align="center"><strong>C</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vishvampatel2006-creator&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286295455%3Fu%3D498f68a4d8f112d7d8072da6c59424c0a391c1eb%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="PATEL VISHVA MUKESKUMAR contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/vishvampatel2006-creator">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>PATEL VISHVA MUKESKUMAR · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vishvampatel2006-creator">GitSkins</a></sub></p>
