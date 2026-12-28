@@ -5,10 +5,10 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · vishvampatel2006-creator</sub></p>
 <h1>PATEL VISHVA MUKESKUMAR</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>B.Tech CSE Undergraduate | Exploring AI, Machine Learning, &amp; Data Science | Fluent in Java, C++, and Python</p>
+<h2>AI/ML &amp; Data Science Student · Practical Builds</h2>
+<p>B.Tech CSE (AI/ML &amp; Data Science) @ GSFC University | Building vision, ML, and Java/web prototypes</p>
 <p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in VADODARA , INDIA</sub></p>
+<p><sub>Based in VADODARA, INDIA</sub></p>
 <p>
   <a href="https://github.com/vishvampatel2006-creator">GitHub</a> ·
   <a href="https://leetcode.com/u/Vishva0512/">LeetCode</a> ·
@@ -27,13 +27,13 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · HTML · Java</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>AI/ML &amp; Data Science internships · Python, Notebooks &amp; Java</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>9 repositories · 3 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>98 contributions · 41 active days</p></td>
 </tr>
 </table>
 
-<p><sub>B.Tech CSE Undergraduate | Exploring AI, Machine Learning, &amp; Data Science | Fluent in Java, C++, and Python</sub></p>
+<p><sub>B.Tech CSE Undergraduate | AI, Machine Learning &amp; Data Science | Java, C++, and Python</sub></p>
 
 <h2>Proof at a glance</h2>
 
@@ -111,7 +111,7 @@
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to AI/ML &amp; Data Science internships, research collaboration, and practical builds.</p></td>
 <td width="38%" valign="middle" align="right">
   <a href="https://github.com/vishvampatel2006-creator">GitHub</a> ·
   <a href="https://leetcode.com/u/Vishva0512/">LeetCode</a> ·
